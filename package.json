@@ -1,0 +1,9 @@
+{
+  "name": "fargo-sky-tracker",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev -w @app/web"
+  }
+}
+
